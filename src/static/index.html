@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LoveScanner™ - Le seul test qui te révèle la vérité sur toi</title>
+    <link rel="stylesheet" href="/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Page d'accueil -->
+    <div id="home-page" class="page active">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="logo">
+                    <h1>LoveScanner™</h1>
+                    <div class="tagline">Le seul test qui te révèle la vérité sur toi (et les autres)</div>
+                    <div class="powered-by">Propulsé par Bot🧑‍💻</div>
+                </div>
+                
+                <div class="hero-text">
+                    <h2>🧠 « Ce n'est pas un jeu… c'est une révélation. »</h2>
+                    <h3>❤️ « Ce test connaît ton cœur mieux que toi-même. »</h3>
+                </div>
+                
+                <div class="scanning-animation" id="scanning-animation">
+                    <div class="scanner-line"></div>
+                    <div class="scanner-text">LoveScanner analyse ton âme...</div>
+                </div>
+                
+                <button class="cta-button" id="start-test-btn">
+                    <span>Commencer le test</span>
+                    <div class="button-glow"></div>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Faux commentaires -->
+        <div class="testimonials">
+            <h3>Ce que disent nos utilisateurs :</h3>
+            <div class="testimonials-grid">
+                <div class="testimonial">
+                    <div class="testimonial-text">"J'y croyais pas, mais c'est tombé juste... maintenant je suis en couple 😳"</div>
+                    <div class="testimonial-author">- Sarah, 19 ans</div>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-text">"Ce site m'a vraiment ouvert les yeux sur qui j'aime."</div>
+                    <div class="testimonial-author">- Aboulaye, 21 ans</div>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-text">"J'ai mis les noms juste pour tester, et c'est fou comment les résultats m'ont touché..."</div>
+                    <div class="testimonial-author">- MomoOfficiel</div>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-text">"C'est drôle mais en vrai… ce truc fait peur tellement ça vise juste !"</div>
+                    <div class="testimonial-author">- Cynthia_R</div>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-text">"Grâce à LoveScanner, j'ai compris ce qu'est vraiment l'amour ❤️."</div>
+                    <div class="testimonial-author">- Fadila M.</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Étape 1: Informations personnelles -->
+    <div id="step1-page" class="page">
+        <div class="form-container">
+            <div class="progress-bar">
+                <div class="progress-fill" style="width: 33%"></div>
+            </div>
+            <h2>Étape 1 - Qui es-tu ?</h2>
+            <form id="personal-info-form">
+                <div class="form-group">
+                    <label for="name">Ton prénom</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="lastname">Ton nom</label>
+                    <input type="text" id="lastname" name="lastname" required>
+                </div>
+                <div class="form-group">
+                    <label>Ton sexe</label>
+                    <div class="gender-buttons">
+                        <button type="button" class="gender-btn" data-gender="female">👩 Fille</button>
+                        <button type="button" class="gender-btn" data-gender="male">👨 Garçon</button>
+                    </div>
+                    <input type="hidden" id="gender" name="gender" required>
+                </div>
+                <div class="form-group">
+                    <label for="birthdate">Ta date de naissance</label>
+                    <input type="date" id="birthdate" name="birthdate" required>
+                </div>
+                <button type="submit" class="next-button">Continuer</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Étape 2: Noms des personnes -->
+    <div id="step2-page" class="page">
+        <div class="form-container">
+            <div class="progress-bar">
+                <div class="progress-fill" style="width: 66%"></div>
+            </div>
+            <h2 id="step2-title">Étape 2 - Qui t'attire ?</h2>
+            <p id="step2-subtitle">Saisis 3 prénoms de personnes qui t'attirent :</p>
+            <form id="names-form">
+                <div class="names-grid">
+                    <div class="form-group">
+                        <label for="name1">Prénom 1</label>
+                        <input type="text" id="name1" name="name1" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="name2">Prénom 2</label>
+                        <input type="text" id="name2" name="name2" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="name3">Prénom 3</label>
+                        <input type="text" id="name3" name="name3" required>
+                    </div>
+                </div>
+                <button type="submit" class="next-button">Analyser ma compatibilité</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Étape 3: Calcul en cours -->
+    <div id="calculating-page" class="page">
+        <div class="calculating-container">
+            <h2>Calcul en cours...</h2>
+            <div class="ai-animation">
+                <div class="ai-brain">🧠</div>
+                <div class="ai-text">L'IA analyse tes données...</div>
+            </div>
+            <div class="loading-bar">
+                <div class="loading-fill"></div>
+            </div>
+            <div class="calculating-steps">
+                <div class="step">✓ Analyse de ta personnalité</div>
+                <div class="step">✓ Calcul des compatibilités</div>
+                <div class="step">✓ Génération des résultats</div>
+                <div class="step active">⏳ Finalisation...</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Résultats -->
+    <div id="results-page" class="page">
+        <div class="results-container">
+            <h2>🎯 Tes résultats LoveScanner™</h2>
+            <div class="results-grid" id="results-grid">
+                <!-- Les résultats seront générés dynamiquement -->
+            </div>
+            <button class="reveal-button" id="reveal-btn">Découvrir la vérité</button>
+        </div>
+    </div>
+
+    <!-- Révélation -->
+    <div id="reveal-page" class="page">
+        <div class="reveal-container">
+            <div class="reveal-animation">
+                <h1>😁 SURPRISE !</h1>
+                <h2>Tu viens d'être DUPÉ par DazBot 🧑‍💻 !</h2>
+                <h3>Bravo à toi 😄</h3>
+            </div>
+            
+            <div class="viral-section">
+                <h3>Maintenant, c'est ton tour de piéger tes amis !</h3>
+                <div class="viral-link-container">
+                    <input type="text" id="viral-link" readonly>
+                    <button id="copy-link-btn">Copier le lien</button>
+                </div>
+                <div class="share-buttons">
+                    <button class="share-btn whatsapp" id="share-whatsapp">Partager sur WhatsApp</button>
+                    <button class="share-btn facebook" id="share-facebook">Partager sur Facebook</button>
+                    <button class="share-btn twitter" id="share-twitter">Partager sur Twitter</button>
+                </div>
+            </div>
+            
+            <div class="stats-section" id="stats-section" style="display: none;">
+                <h3>📊 Statistiques de ton lien</h3>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-number" id="total-clicks">0</div>
+                        <div class="stat-label">personnes ont joué avec ton lien</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" id="mentions-count">0</div>
+                        <div class="stat-label">personnes t'ont mis dans leur top 3 😱</div>
+                    </div>
+                </div>
+                <button id="refresh-stats-btn">🔄 Actualiser les stats</button>
+            </div>
+            
+            <button class="restart-button" id="restart-btn">Refaire le test</button>
+        </div>
+    </div>
+
+    <script src="/script.js"></script>
+</body>
+</html>
+
